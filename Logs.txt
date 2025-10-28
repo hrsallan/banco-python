@@ -1,0 +1,3 @@
+[23/09/2025 18:34:33] O Usuário:Allan depositou R$10000.0
+[29/09/2025 10:04:37] O Usuário:Alex depositou R$10000.0
+[29/09/2025 10:05:31] O Usuário:Alex tranferiu R$500.0 para o Usuário:Allan
