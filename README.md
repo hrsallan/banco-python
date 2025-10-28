@@ -1,8 +1,6 @@
 # Sistema Bancário Simples em Python
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=python" />
-</div>
+<img src="https://skillicons.dev/icons?i=python" />
 
 ## 🏦 Descrição
 
