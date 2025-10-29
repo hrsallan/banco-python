@@ -68,7 +68,7 @@ Para executar este projeto, você precisa ter o **Python 3** instalado.
 5.  O menu principal será exibido, e você poderá começar a interagir com o sistema.
 
 
-## 👨‍💻 Autor
+## 👨🏻‍💻  Autor
 
 * **Autor:** Allan Henrique Rosa Silva
 * **Instituição:** UNIPAC Barbacena
